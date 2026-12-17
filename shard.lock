@@ -10,7 +10,7 @@ shards:
 
   db:
     git: https://github.com/crystal-lang/crystal-db.git
-    version: 0.13.1
+    version: 0.15.0
 
   exception_page:
     git: https://github.com/crystal-loot/exception_page.git
@@ -26,7 +26,7 @@ shards:
 
   kemal:
     git: https://github.com/kemalcr/kemal.git
-    version: 1.13.0
+    version: 1.15.0
 
   kemal-kilt:
     git: https://github.com/crystal-garage/kemal-kilt.git
@@ -38,11 +38,11 @@ shards:
 
   lustra:
     git: https://github.com/crystal-garage/lustra.git
-    version: 0.18.3+git.commit.4591ccd7b92a910f447f30679c0caf8e3dc70c3e
+    version: 0.18.3+git.commit.0222e48f03d8d3870b6b7f9212d7a52b75ddaeb8
 
   pg:
     git: https://github.com/will/crystal-pg.git
-    version: 0.29.0
+    version: 0.32.0+git.commit.c306b5876760f373c73d472769bc3cf296ed91ef
 
   radix:
     git: https://github.com/luislavena/radix.git
